@@ -227,8 +227,6 @@ AI is improving healthcare by helping doctors detect diseases and provide better
 | Language | Basic | Clear and easy to understand |
 | Quality | Normal | Improved using prompt patterns |
 
-## REFERENCES
-
 
 ## RESULT
 
