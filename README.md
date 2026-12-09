@@ -1,66 +1,239 @@
-# Ex.No.10
-Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
+# EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
 
-## Date:
-## Reg. No.
+**Name: khamalraaj S**  
+**Register Number: 212224230122**  
 
-## Aim:
-To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+## AIM
 
-## Procedure:
-1.	Introduction to Prompt Patterns: Begin by understanding the following prompt patterns:
-○	Query Decomposition: Breaking down complex queries into smaller, actionable parts.
-○	Decision Making: Asking the model to choose between options or directions.
-○	Answer Engineering: Refining outputs by giving detailed instructions on how to structure or format the answer.
-○	Fact Check List: Ensuring the content is factually accurate, especially for reports or case studies.
-○	Tail Generation: Extending the content logically to create depth in storytelling or analysis.
-○	Menu Actions: Presenting multiple action choices and guiding the AI to select one.
-○	Semantic Filter: Applying filters to control the tone, style, and accuracy of the content.
-2.	Choosing the Content Type: Decide on the type of content you want to create. This could be:
-○	Reports (e.g., industry analysis, sustainability reports, etc.)
-○	Case Studies (e.g., business solutions, technological innovations)
-○	Articles (e.g., opinion pieces, educational articles)
-○	Creative Content (e.g., comic book story, short stories, video scripts)
-3.	For example, you could choose a business report on market trends, a case study on a successful startup, or even a story-based prompt like creating a fictional world for a comic.
-4.	Creating the Prompts:
-○	Start with simple prompts to generate initial content.
-○	Gradually refine the prompts, moving toward more complex techniques like decision-making (asking the model to pick one of several options), tail generation (extending the narrative), and semantic filtering (adjusting style or tone).
-5.	Generating and Refining Outputs: Use the model to generate initial drafts, and then refine the outputs using iterative adjustments:
-○	For a report, prompt the model with basic data, then ask for a deeper analysis and insights.
-○	For creative content, refine the initial story idea with specific details on characters, settings, or actions.
-6.	Review and Evaluation: After generating content, evaluate the outputs for:
-○	Coherence: Is the generated content logical and structured?
-○	Creativity/Originality: Is the content engaging and fresh?
-○	Accuracy: Is the content factually accurate (for reports and case studies)?
-○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
-________________________________________
-Test Case Scenarios for Content Generation: (USE ANY 2)
-content generation scenarios:
-1.	Business Report on Market Trends
-2.	Case Study on Business Success
-3.	Article on Climate Change
-4.	Creative Writing - Sci-Fi Short Story
-5.	Educational Report on Renewable Energy
-6.	Product Launch Announcement
-7.	Travel Blog Post
-8.	Research Paper on Artificial Intelligence
-9.	Interview Transcript for Documentary
-10.	Sustainability Practices in Fashion
-11.	How to Build an E-commerce Website
-12.	Social Issue Awareness Campaign
-13.	Artificial Intelligence Impact on Healthcare
-## Instructions:
-1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
-2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
-3.	Refine Your Prompts: Gradually introduce more complexity by adding details, refining the structure, and using different prompt techniques like decision making or semantic filtering.
-4.	Evaluate the Output: Review the generated content for clarity, creativity, and accuracy.
-5.	Iterate for Improvement: Based on the feedback, refine the prompts and regenerate the content as needed.
+To create reports and articles using different AI prompting techniques and improve the generated content.
 
-## Deliverables:
-1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
-2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
-3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
-4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
+## TOOLS REQUIRED
 
-## Conclusion:
-By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
+- ChatGPT
+- Microsoft word
+## INTRODUCTION
+
+Prompt patterns are techniques used to give clear instructions to AI tools. They help generate better answers, reports, and articles.
+
+In this experiment, seven prompt patterns are used to create two types of content:
+
+1. Report on Renewable Energy.
+2. Article on AI in Healthcare.
+
+## PROMPT PATTERNS USED
+
+1. **Query Decomposition:** Dividing a big topic into smaller questions.
+2. **Decision Making:** Selecting the best information from different options.
+3. **Answer Engineering:** Asking AI to give answers in a specific format.
+4. **Fact Check List:** Checking whether the information is correct.
+5. **Tail Generation:** Adding more useful information to the answer.
+6. **Menu Actions:** Asking AI to summarize, expand, or simplify content.
+7. **Semantic Filter:** Removing unnecessary information.
+
+---
+
+# SCENARIO 1: RENEWABLE ENERGY
+
+## 1. First Draft
+
+**Prompt:**
+
+"Write a simple report about Renewable Energy. Include its types, advantages, disadvantages, and applications."
+
+**Output:**
+
+### Renewable Energy
+
+Renewable energy is energy obtained from natural sources that are available continuously.
+
+**Types:**
+- Solar Energy
+- Wind Energy
+- Hydropower
+- Biomass Energy
+- Geothermal Energy
+
+**Advantages:**
+- Reduces pollution.
+- Saves natural resources.
+- Reduces the use of fossil fuels.
+
+**Disadvantages:**
+- High installation cost.
+- Depends on weather conditions.
+- Requires storage facilities.
+
+**Applications:**
+- Electricity generation.
+- Agriculture.
+- Industries.
+- Homes.
+
+**Conclusion:**
+
+Renewable energy helps protect the environment and provides clean energy for the future.
+
+## 2. Applying Prompt Patterns
+
+| Prompt Pattern | Prompt Used |
+|---|---|
+| Query Decomposition | Divide renewable energy into types, uses, advantages, and disadvantages. |
+| Decision Making | Select the three most important renewable energy sources. |
+| Answer Engineering | Write the report using simple headings and bullet points. |
+| Fact Check List | Check the important facts about renewable energy. |
+| Tail Generation | Add information about future renewable energy technologies. |
+| Menu Actions | Summarize and simplify the report. |
+| Semantic Filter | Remove repeated and unrelated information. |
+
+## 3. Final Output
+
+### Report on Renewable Energy
+
+**Introduction:**
+
+Renewable energy is energy produced from natural sources such as sunlight, wind, and water. These sources are naturally replenished and help reduce pollution.
+
+**Types of Renewable Energy:**
+
+1. Solar Energy – Energy obtained from sunlight using solar panels.
+2. Wind Energy – Electricity produced using wind turbines.
+3. Hydropower – Electricity generated using flowing water.
+4. Biomass – Energy produced from organic materials.
+5. Geothermal Energy – Energy obtained from heat inside the Earth.
+
+**Advantages:**
+- Environment-friendly.
+- Reduces pollution.
+- Saves fossil fuels.
+- Supports sustainable development.
+
+**Disadvantages:**
+- High initial cost.
+- Depends on natural conditions.
+- Energy storage can be expensive.
+
+**Applications:**
+- Electricity production.
+- Street lighting.
+- Agricultural activities.
+- Industrial use.
+- Residential buildings.
+
+**Conclusion:**
+
+Renewable energy is important for a clean and green future. Using renewable energy can reduce pollution and protect natural resources.
+
+---
+
+# SCENARIO 2: AI IN HEALTHCARE
+
+## 1. First Draft
+
+**Prompt:**
+
+"Write a simple article about the impact of Artificial Intelligence in Healthcare. Include applications, benefits, challenges, and future scope."
+
+**Output:**
+
+### Impact of AI in Healthcare
+
+Artificial Intelligence (AI) is changing the healthcare industry. It helps doctors detect diseases, analyze medical reports, and improve patient care.
+
+**Applications:**
+- Disease detection.
+- Medical image analysis.
+- Robotic surgery.
+- Patient monitoring.
+- Drug discovery.
+
+**Benefits:**
+- Saves time.
+- Helps doctors.
+- Improves disease detection.
+- Supports better treatment.
+
+**Challenges:**
+- Data privacy problems.
+- High cost.
+- Incorrect results.
+- Need for human supervision.
+
+**Conclusion:**
+
+AI helps improve healthcare services and supports doctors in treating patients.
+
+## 2. Applying Prompt Patterns
+
+| Prompt Pattern | Prompt Used |
+|---|---|
+| Query Decomposition | Divide AI in healthcare into applications, benefits, challenges, and future scope. |
+| Decision Making | Select the most useful applications of AI in healthcare. |
+| Answer Engineering | Write the article using simple language and headings. |
+| Fact Check List | Check the important facts about AI in healthcare. |
+| Tail Generation | Add a real-world example of AI in disease detection. |
+| Menu Actions | Summarize and simplify the article. |
+| Semantic Filter | Remove unnecessary information and repeated points. |
+
+## 3. Final Output
+
+### Impact of Artificial Intelligence on Healthcare
+
+**Introduction:**
+
+Artificial Intelligence (AI) is an important technology in healthcare. It helps doctors analyze medical information and improve patient care.
+
+**Applications of AI:**
+
+1. Disease Detection – AI helps identify diseases from medical reports and images.
+2. Medical Imaging – AI helps analyze X-rays, CT scans, and MRI scans.
+3. Robotic Surgery – AI-assisted systems support doctors during surgery.
+4. Patient Monitoring – AI helps monitor patient health.
+5. Drug Discovery – AI helps researchers study new medicines.
+
+**Benefits:**
+- Faster disease detection.
+- Saves time.
+- Helps doctors make decisions.
+- Improves patient care.
+- Supports medical research.
+
+**Challenges:**
+- Patient data privacy.
+- High implementation cost.
+- Possibility of incorrect results.
+- Need for human supervision.
+
+**Real-World Example:**
+
+AI can analyze chest X-rays and highlight areas that may need further examination. Doctors check the results before making medical decisions.
+
+**Future Scope:**
+
+AI may help develop smart hospitals, better medical robots, remote patient monitoring, and personalized treatment.
+
+**Conclusion:**
+
+AI is improving healthcare by helping doctors detect diseases and provide better treatment. However, AI should support doctors and not completely replace them.
+
+---
+
+# EVALUATION
+
+| Criteria | First Draft | Final Output |
+|---|---|---|
+| Content | Basic information | More detailed information |
+| Structure | Simple | Well organized |
+| Accuracy | General facts | Important facts identified for checking |
+| Language | Basic | Clear and easy to understand |
+| Quality | Normal | Improved using prompt patterns |
+
+## REFERENCES
+
+
+## RESULT
+
+Successfully created a report on Renewable Energy and an article on AI in Healthcare using seven different prompt patterns.
+
+## CONCLUSION
+
+This experiment helped us understand how different prompt patterns can improve AI-generated content. The prompts helped create simple, clear, and well-organized reports and articles.
