@@ -1,7 +1,7 @@
 # EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
 
-**Name: khamalraaj S**  
-**Register Number: 212224230122**  
+**Name:** Khamalraaj S  
+**Register Number:** 212224230122
 
 ## AIM
 
@@ -9,11 +9,12 @@ To create reports and articles using different AI prompting techniques and impro
 
 ## TOOLS REQUIRED
 
-- ChatGPT
-- Microsoft word
+- ChatGPT – Content generation and prompt refinement
+- Microsoft Word – Document creation and formatting
+
 ## INTRODUCTION
 
-Prompt patterns are techniques used to give clear instructions to AI tools. They help generate better answers, reports, and articles.
+Prompt patterns are techniques used to give clear instructions to AI tools. They help generate better answers, reports and articles.
 
 In this experiment, seven prompt patterns are used to create two types of content:
 
@@ -27,7 +28,7 @@ In this experiment, seven prompt patterns are used to create two types of conten
 3. **Answer Engineering:** Asking AI to give answers in a specific format.
 4. **Fact Check List:** Checking whether the information is correct.
 5. **Tail Generation:** Adding more useful information to the answer.
-6. **Menu Actions:** Asking AI to summarize, expand, or simplify content.
+6. **Menu Actions:** Asking AI to summarize, expand or simplify content.
 7. **Semantic Filter:** Removing unnecessary information.
 
 ---
@@ -77,7 +78,7 @@ Renewable energy helps protect the environment and provides clean energy for the
 
 | Prompt Pattern | Prompt Used |
 |---|---|
-| Query Decomposition | Divide renewable energy into types, uses, advantages, and disadvantages. |
+| Query Decomposition | Divide renewable energy into types, uses, advantages and disadvantages. |
 | Decision Making | Select the three most important renewable energy sources. |
 | Answer Engineering | Write the report using simple headings and bullet points. |
 | Fact Check List | Check the important facts about renewable energy. |
@@ -91,7 +92,7 @@ Renewable energy helps protect the environment and provides clean energy for the
 
 **Introduction:**
 
-Renewable energy is energy produced from natural sources such as sunlight, wind, and water. These sources are naturally replenished and help reduce pollution.
+Renewable energy is energy produced from natural sources such as sunlight, wind and water. These sources are naturally replenished and help reduce pollution.
 
 **Types of Renewable Energy:**
 
@@ -123,6 +124,10 @@ Renewable energy is energy produced from natural sources such as sunlight, wind,
 
 Renewable energy is important for a clean and green future. Using renewable energy can reduce pollution and protect natural resources.
 
+### Generated DOCX Report
+
+[Download Renewable Energy Report](Final_Report_Renewable_Energy.docx)
+
 ---
 
 # SCENARIO 2: AI IN HEALTHCARE
@@ -137,7 +142,7 @@ Renewable energy is important for a clean and green future. Using renewable ener
 
 ### Impact of AI in Healthcare
 
-Artificial Intelligence (AI) is changing the healthcare industry. It helps doctors detect diseases, analyze medical reports, and improve patient care.
+Artificial Intelligence (AI) is changing the healthcare industry. It helps doctors detect diseases, analyze medical reports and improve patient care.
 
 **Applications:**
 - Disease detection.
@@ -166,7 +171,7 @@ AI helps improve healthcare services and supports doctors in treating patients.
 
 | Prompt Pattern | Prompt Used |
 |---|---|
-| Query Decomposition | Divide AI in healthcare into applications, benefits, challenges, and future scope. |
+| Query Decomposition | Divide AI in healthcare into applications, benefits, challenges and future scope. |
 | Decision Making | Select the most useful applications of AI in healthcare. |
 | Answer Engineering | Write the article using simple language and headings. |
 | Fact Check List | Check the important facts about AI in healthcare. |
@@ -185,7 +190,7 @@ Artificial Intelligence (AI) is an important technology in healthcare. It helps 
 **Applications of AI:**
 
 1. Disease Detection – AI helps identify diseases from medical reports and images.
-2. Medical Imaging – AI helps analyze X-rays, CT scans, and MRI scans.
+2. Medical Imaging – AI helps analyze X-rays, CT scans and MRI scans.
 3. Robotic Surgery – AI-assisted systems support doctors during surgery.
 4. Patient Monitoring – AI helps monitor patient health.
 5. Drug Discovery – AI helps researchers study new medicines.
@@ -209,11 +214,15 @@ AI can analyze chest X-rays and highlight areas that may need further examinatio
 
 **Future Scope:**
 
-AI may help develop smart hospitals, better medical robots, remote patient monitoring, and personalized treatment.
+AI may help develop smart hospitals, better medical robots, remote patient monitoring and personalized treatment.
 
 **Conclusion:**
 
 AI is improving healthcare by helping doctors detect diseases and provide better treatment. However, AI should support doctors and not completely replace them.
+
+### Generated DOCX Article
+
+[Download AI in Healthcare Article](Final_Report_Impact_of_AI_on_Healthcare.docx)
 
 ---
 
@@ -227,6 +236,22 @@ AI is improving healthcare by helping doctors detect diseases and provide better
 | Language | Basic | Clear and easy to understand |
 | Quality | Normal | Improved using prompt patterns |
 
+## OBSERVATIONS
+
+1. Query decomposition helped divide large topics into smaller sections.
+2. Decision making helped select relevant information.
+3. Answer engineering improved the structure of the content.
+4. Fact check lists helped identify information that required verification.
+5. Tail generation added useful details to the content.
+6. Menu actions helped summarize and simplify the generated content.
+7. Semantic filtering helped remove repeated and unrelated information.
+
+## DELIVERABLES
+
+1. Report on Renewable Energy in DOCX format.
+2. Article on AI in Healthcare in DOCX format.
+3. First draft and final generated content.
+4. Prompt patterns and their applications.
 
 ## RESULT
 
@@ -234,4 +259,4 @@ Successfully created a report on Renewable Energy and an article on AI in Health
 
 ## CONCLUSION
 
-This experiment helped us understand how different prompt patterns can improve AI-generated content. The prompts helped create simple, clear, and well-organized reports and articles.
+This experiment helped us understand how different prompt patterns can improve AI-generated content. The prompts helped create simple, clear and well-organized reports and articles.
